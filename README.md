@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Liannet Acosta Gutierrez
 
-<!--
-**liannetacosta/liannetacosta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Energy Engineer | Heat Transfer | Process Simulation
 
-Here are some ideas to get you started:
+I am an Energy Engineer with a Master's degree in Renewable Energy and a strong interest in computational modeling of thermal processes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My academic background combines renewable energy, heat transfer, computational fluid dynamics (CFD), and process simulation. I am passionate about developing engineering solutions that improve the efficiency and sustainability of industrial energy systems.
+
+---
+
+## Research & Professional Interests
+
+- Heat Transfer
+- Process Simulation
+- Solar Thermal Energy
+- Computational Fluid Dynamics (CFD)
+- Thermal Systems
+- Sustainable Energy
+
+---
+
+## Currently Learning
+
+- MATLAB & Simulink
+- Python for Engineering
+- Git & GitHub
+- ANSYS Fluent
+- OpenFOAM
+
+---
+
+## Current Projects
+
+- Hydrothermal Liquefaction Reactor CFD
+- Solar Thermal Systems Modeling
+- Heat Exchanger Simulation
+- Python for Engineering Applications
+
+---
+
+## Career Goal
+
+I aspire to contribute to the development of industrial thermal processes through computational modeling, simulation, and engineering research.
+
+My long-term goal is to pursue a fully funded Ph.D. focused on computational methods for sustainable energy systems and industrial heat transfer.
+
+---
+
+## Connect with me
+
+- LinkedIn *(coming soon)*
+- USA
